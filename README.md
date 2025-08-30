@@ -14,7 +14,8 @@ This repository contains the code for the study **“Response function as a quan
   Provides visualizations of the learned weight matrices to inspect network connectivity patterns.
 
 - **Data folder**  
-  Contains scripts for reading and preprocessing raw ECoG data as well as 1-second segment fits for each stage.
+  Contains scripts for reading and preprocessing raw ECoG data as well as 1-second segment fits for each stage.  
+  **Note:** To run the scripts, you need to download the raw data from [Neurotycho dataset](https://neurotycho.org/expdatalist/listview?task=78).
 
 ## Requirements
 
